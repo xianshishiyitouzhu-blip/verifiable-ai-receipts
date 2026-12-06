@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Syntax check
+        run: python -m py_compile verifiable_ai_receipt.py test_verifiable_ai_receipt.py
+      - name: Run unit tests
+        run: python -m unittest test_verifiable_ai_receipt.py -v
+      - name: Run benchmark sanity check
+        run: python verifiable_ai_receipt.py

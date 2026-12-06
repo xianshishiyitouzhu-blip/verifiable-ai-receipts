@@ -1,0 +1,142 @@
+{
+  "snapshot": {
+    "captured_utc": "2026-12-06T13:04:00Z",
+    "arweave_network": "arweave.N.1",
+    "arweave_height": 2057049,
+    "arweave_peers": 255,
+    "winston_per_1kib": 3152433538,
+    "winston_per_1mib": 12495328735,
+    "winston_per_1gib": 12756204377915,
+    "ar_usd": 1.93,
+    "nos_usd": 0.259906,
+    "sol_usd": 61.5,
+    "mx_usd": 1.42,
+    "solana_memo_base_fee_lamports": 5000,
+    "lamports_per_sol": 1000000000
+  },
+  "benchmark": {
+    "num_receipts": 1000,
+    "verified_receipts": 1000,
+    "verified_merkle_proofs": 1000,
+    "build_total_ms": 14.61,
+    "build_receipts_per_sec": 68448.6,
+    "verify_total_ms": 12.99,
+    "verify_receipts_per_sec": 76993.0,
+    "merkle_tree_build_ms": 1.41,
+    "merkle_prove_and_verify_all_ms": 9.81,
+    "avg_receipt_canonical_bytes": 822,
+    "min_receipt_bytes": 822,
+    "max_receipt_bytes": 822,
+    "sample_merkle_root": "90309032c93ca92ef983e945faadd25b657a76bc0513fc284f6b7f30c6b79358",
+    "sample_receipt": {
+      "schema_version": "vai-receipt/1.0",
+      "job_id": "nos-job-000000",
+      "worker_id": "nosana-node-00",
+      "model_id": "llama-3.3-70b-q4km",
+      "model_weights_sha256": "7e010adf0b78ec287f8ac465f7f1bcfe43441b9e8894580effed1e0a89aef74e",
+      "prompt_sha256": "cc7d39ae7beeabb747a6074a22a57504df7c35f0be2d9ac6d83e76f6d2d7b7ba",
+      "params_sha256": "b582f20e09c3b0d6cc18c5b41682c7a51a2eacdd1d17c865460bc3ccb0fdfa59",
+      "output_sha256": "6712780a31654e8b16537952a28839852dc22a77730e8aa3558e41e6a4c47f9f",
+      "gpu_class": "NVIDIA-RTX-4090-24GB",
+      "prompt_tokens": 64,
+      "completion_tokens": 48,
+      "latency_ms": 310.0,
+      "timestamp_utc": "2026-12-06T13:04:00Z",
+      "nonce": "n-00000000",
+      "receipt_digest": "ff9bfc3527dc075eeddf00cf6329b978d846f2f7ddc7e991389671e754326b01",
+      "attestation_alg": "HMAC-SHA256-DEMO",
+      "signature_hex": "52135f715ccb44960f4a48dc3f1276873e6442b47d50cd4bf006b5807b468dd0"
+    }
+  },
+  "storage_economics": {
+    "live_tiers": {
+      "1_kib_ar": 0.003152,
+      "1_kib_usd": 0.006084,
+      "1_mib_ar": 0.012495,
+      "1_mib_usd": 0.024116,
+      "1_gib_ar": 12.756204,
+      "1_gib_usd": 24.6195,
+      "solana_memo_tx_usd": 0.000308
+    },
+    "batch_economics": [
+      {
+        "batch_size_receipts": 1,
+        "bundle_bytes": 1078,
+        "bundle_kib": 1.05,
+        "arweave_cost_ar": 0.003153,
+        "arweave_cost_usd": 0.006085,
+        "solana_memo_usd": 0.000308,
+        "total_usd_per_batch": 0.006393,
+        "cost_per_receipt_usd": 0.00639263,
+        "receipts_per_1_usd": 156,
+        "merkle_proof_depth": 0,
+        "merkle_proof_bytes": 0
+      },
+      {
+        "batch_size_receipts": 10,
+        "bundle_bytes": 8476,
+        "bundle_kib": 8.28,
+        "arweave_cost_ar": 0.003219,
+        "arweave_cost_usd": 0.006212,
+        "solana_memo_usd": 0.000308,
+        "total_usd_per_batch": 0.00652,
+        "cost_per_receipt_usd": 0.000652,
+        "receipts_per_1_usd": 1533,
+        "merkle_proof_depth": 4,
+        "merkle_proof_bytes": 128
+      },
+      {
+        "batch_size_receipts": 100,
+        "bundle_bytes": 82456,
+        "bundle_kib": 80.52,
+        "arweave_cost_ar": 0.003879,
+        "arweave_cost_usd": 0.007486,
+        "solana_memo_usd": 0.000308,
+        "total_usd_per_batch": 0.007793,
+        "cost_per_receipt_usd": 7.793e-05,
+        "receipts_per_1_usd": 12831,
+        "merkle_proof_depth": 7,
+        "merkle_proof_bytes": 224
+      },
+      {
+        "batch_size_receipts": 1000,
+        "bundle_bytes": 822256,
+        "bundle_kib": 802.98,
+        "arweave_cost_ar": 0.010477,
+        "arweave_cost_usd": 0.02022,
+        "solana_memo_usd": 0.000308,
+        "total_usd_per_batch": 0.020528,
+        "cost_per_receipt_usd": 2.053e-05,
+        "receipts_per_1_usd": 48714,
+        "merkle_proof_depth": 10,
+        "merkle_proof_bytes": 320
+      },
+      {
+        "batch_size_receipts": 10000,
+        "bundle_bytes": 8220256,
+        "bundle_kib": 8027.59,
+        "arweave_cost_ar": 0.097696,
+        "arweave_cost_usd": 0.188553,
+        "solana_memo_usd": 0.000308,
+        "total_usd_per_batch": 0.18886,
+        "cost_per_receipt_usd": 1.889e-05,
+        "receipts_per_1_usd": 52949,
+        "merkle_proof_depth": 14,
+        "merkle_proof_bytes": 448
+      },
+      {
+        "batch_size_receipts": 100000,
+        "bundle_bytes": 82200256,
+        "bundle_kib": 80273.69,
+        "arweave_cost_ar": 0.976586,
+        "arweave_cost_usd": 1.884811,
+        "solana_memo_usd": 0.000308,
+        "total_usd_per_batch": 1.885118,
+        "cost_per_receipt_usd": 1.885e-05,
+        "receipts_per_1_usd": 53047,
+        "merkle_proof_depth": 17,
+        "merkle_proof_bytes": 544
+      }
+    ]
+  }
+}
